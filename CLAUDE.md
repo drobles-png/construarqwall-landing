@@ -3,7 +3,7 @@
 Creado desde la plantilla `drobles-png/landings-vsl` con la skill `landings-vsl`.
 
 ## Cliente
-- **Construarqwall** (marca visible: The Wall Estudio Arquitectónico, IG @thewall.arquitectura).
+- **ConstruarQwall** (así se escribe el nombre; el logo es el de The Wall Estudio Arquitectónico, IG @thewall.arquitectura).
   Habla en el VSL: **Andrés**, arquitecto. Remodelaciones de casas (áreas sociales, patios,
   piscinas, cocinas, fachadas) en Samborondón, Ciudad Celeste, Villa Club, La Joya, Villas del Rey,
   Mocolí, Puerto Azul y Vía a la Costa.
@@ -42,15 +42,11 @@ cajetín de presupuesto. Barlow Condensed + Barlow. Colores del logo: greige `#a
 - Pruebas: `e2e/agenda.json` (califica) y `e2e/no-califica.json` (zona = otra).
 
 ## Pendientes
-- Color del reproductor de Wistia (hoy azul por defecto; se cambia en Wistia, no en el repo).
-- **Foto de Andrés**: lista (`public/foto-persona.webp`, portada y presentación). Antes: render de fachada
-  (`public/portada-fachada.webp`) y de área social (`public/area-social.webp`).
 - Fotos de obras: renders del IG del cliente (`public/obra-*.webp`, 3:2). Originales en
   `~/Downloads/thewall.arquitectura/`.
 - Revisar que los workflows de GHL no tengan la acción "API de conversión de Meta" en registro,
   cualificación o cita (el servidor es `/api/capi` de la landing).
-- Logo en vector/PNG en alta (el SVG actual está redibujado a mano).
-- Apellido de Andrés y si la marca visible es "The Wall" o "Construarqwall".
+- Apellido de Andrés.
 - Datos legales: razón social y RUC (`LEGAL`).
 - Estrategia e identidad de marca en Metrics (`ficha_tecnica` vacía).
 

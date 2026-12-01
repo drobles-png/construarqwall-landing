@@ -4,7 +4,7 @@
 
 // ── Cliente ───────────────────────────────────────────────────────────────────
 export const CLIENT = {
-  name: 'Construarqwall', // nombre comercial que se muestra: "Mi Marca"
+  name: 'ConstruarQwall', // nombre comercial que se muestra: "Mi Marca"
   person: 'Andrés', // quien habla en el VSL (apellido pendiente)
   instagram: 'https://www.instagram.com/thewall.arquitectura/', // URL completa
   facebook: '',
