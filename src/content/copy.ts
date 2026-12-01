@@ -27,7 +27,7 @@ export const SEO = {
   },
   video: {
     title: `Mira el video | ${BRAND_NAME}`,
-    description: 'Cómo diseñamos, presupuestamos y construimos tu remodelación con una arquitecta responsable de principio a fin.',
+    description: 'Cómo diseñamos, presupuestamos y construimos tu remodelación con un arquitecto responsable de principio a fin.',
   },
   booking: { title: `Agenda tu visita técnica | ${BRAND_NAME}`, description: 'Elige el día y la hora de tu visita técnica.' },
   booked: { title: `Visita confirmada | ${BRAND_NAME}`, description: 'Tu visita técnica está confirmada.' },
@@ -39,16 +39,16 @@ export const SEO = {
 }
 
 // ── Landing (/) ───────────────────────────────────────────────────────────────
-// Estructura corta: hero → banda (el orden) + obras → los 4 pasos → Dayanara.
+// Estructura corta: hero → banda (el orden) + obras → los 4 pasos → Andrés.
 // Todas las frases salen del VSL.
 export const LANDING = {
   // Temporizador del encabezado (components/CountdownTimer.vue). short = versión de celular.
   timer: { label: 'Agenda de visitas técnicas', short: 'Agenda', prefix: 'Cierra en' },
   headline: 'Antes de romper una sola pared,',
   headlineAccent: 'diseñamos tu proyecto y te decimos cuánto cuesta.',
-  sub: 'Remodelaciones de casas en Samborondón y Vía a la Costa: áreas sociales, patios, piscinas, cocinas y fachadas. Con una arquitecta que responde por tu obra de principio a fin.',
+  sub: 'Remodelaciones de casas en Samborondón y Vía a la Costa: áreas sociales, patios, piscinas, cocinas y fachadas. Con un arquitecto que responde por tu obra de principio a fin.',
   videoLabel: 'Mira el video',
-  videoCaption: `${PERSON_NAME} · Arquitecta de ${BRAND_NAME}`,
+  videoCaption: `${PERSON_NAME} · Arquitecto de ${BRAND_NAME}`,
   cta: 'Ver el video completo',
   ctaNote: 'Sin costo · Solo te pedimos tus datos para mostrártelo',
 
@@ -88,13 +88,13 @@ export const LANDING = {
   about: {
     title: `Soy ${PERSON_NAME}. Diseño tu proyecto y estoy en tu obra hasta el último día.`,
     text: 'Somos una empresa pequeña a propósito: así voy a tu obra de verdad, no de vez en cuando.',
-    photo: '/area-social.webp',
+    photo: '/foto-persona.webp',
   },
 
   fit: {
     title: '¿Es para ti?',
     yesTitle: 'Sí, si quieres',
-    yes: ['Ver cómo va a quedar antes de romper nada', 'Saber cuánto cuesta antes de empezar', 'Una arquitecta que responda por tu obra'],
+    yes: ['Ver cómo va a quedar antes de romper nada', 'Saber cuánto cuesta antes de empezar', 'Un arquitecto que responda por tu obra'],
     noTitle: 'No, si buscas',
     no: ['Solo el precio más bajo', 'Un diseño para que lo construya otra persona', 'Un arreglo suelto, no una remodelación'],
     minimum: 'Proyectos desde $15.000',
@@ -167,7 +167,7 @@ export const BOOKED = {
 // ── /sin-espacio ──────────────────────────────────────────────────────────────
 export const NO_SPACE = {
   title: 'Todavía no es el momento, y está bien',
-  text: 'Por ahora trabajamos remodelaciones de casas en Samborondón y Vía a la Costa, con una visita técnica de $30 para empezar. Cuando sea tu momento, aquí estamos.',
+  text: 'Por ahora trabajamos remodelaciones de casas en Samborondón, Ciudad Celeste, Mocolí, Villa Club, La Joya, Villas del Rey, Puerto Azul y Vía a la Costa, con una visita técnica de $30 para empezar. Cuando sea tu momento, aquí estamos.',
   cooldown: 'Ya enviaste una solicitud. Podrás intentarlo de nuevo en',
   resourcesTitle: `Mira nuestras obras`,
   resourcesText: 'En Instagram publicamos los diseños, las obras y las piscinas que vamos entregando.',

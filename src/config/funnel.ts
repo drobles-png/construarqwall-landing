@@ -5,7 +5,7 @@
 // ── Cliente ───────────────────────────────────────────────────────────────────
 export const CLIENT = {
   name: 'Construarqwall', // nombre comercial que se muestra: "Mi Marca"
-  person: 'Dayanara', // quien habla en el VSL (apellido pendiente)
+  person: 'Andrés', // quien habla en el VSL (apellido pendiente)
   instagram: 'https://www.instagram.com/thewall.arquitectura/', // URL completa
   facebook: '',
 }
@@ -37,7 +37,7 @@ export const GHL_BOOKING_FRAME_ID = 'CiMZXiIACMrNMkoz1eya_1795017736734'
 // Portada del video en la landing (foto de quien habla). URL de Cloudinary (f_auto,q_auto,w_1200).
 // Si el CDN falla se usa VSL_POSTER_FALLBACK (archivo en public/). Ambos vacíos = recuadro oscuro.
 export const VSL_POSTER = ''
-export const VSL_POSTER_FALLBACK = '/portada-fachada.webp' // ej. '/vsl-poster.webp'
+export const VSL_POSTER_FALLBACK = '/foto-persona.webp' // ej. '/vsl-poster.webp'
 // Logo como URL absoluta (para el JSON-LD de la empresa). Vacío = el JSON-LD va sin logo.
 export const LOGO_URL = 'https://construarqwall-lng.vercel.app/logo.svg'
 

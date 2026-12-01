@@ -114,8 +114,8 @@ const arcs = [140, 220, 300, 380, 460, 540]
               class="poster__img"
               :src="poster"
               alt=""
-              width="836"
-              height="1025"
+              width="900"
+              height="1200"
               fetchpriority="high"
               decoding="async"
               @error="onPosterError"
@@ -190,15 +190,15 @@ const arcs = [140, 220, 300, 380, 460, 540]
     <section class="quote" aria-label="La idea detrás de cómo trabajamos">
       <blockquote v-reveal class="wrap quote__inner">
         <p>{{ LANDING.quote }}</p>
-        <footer>{{ PERSON_NAME }}, arquitecta</footer>
+        <footer>{{ PERSON_NAME }}, arquitecto</footer>
       </blockquote>
     </section>
 
-    <!-- DAYANARA: foto + presentación corta -->
+    <!-- ANDRÉS: foto + presentación corta -->
     <section class="about" aria-labelledby="about-title">
       <div class="wrap about__inner">
         <figure v-reveal class="about__figure">
-          <img :src="LANDING.about.photo" :alt="`Área social diseñada por ${BRAND_NAME}`" width="900" height="1124" loading="lazy" decoding="async" />
+          <img :src="LANDING.about.photo" :alt="PERSON_NAME" width="900" height="1200" loading="lazy" decoding="async" />
         </figure>
         <div v-reveal class="about__copy">
           <h2 id="about-title" class="about__title">{{ LANDING.about.title }}</h2>
@@ -420,6 +420,7 @@ const arcs = [140, 220, 300, 380, 460, 540]
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: center top;
     transition: transform 900ms $ease-out;
   }
 
@@ -806,7 +807,7 @@ const arcs = [140, 220, 300, 380, 460, 540]
   }
 }
 
-// ── Dayanara ──────────────────────────────────────────────────────────────────
+// ── Andrés ────────────────────────────────────────────────────────────────────
 .about {
   padding: 96px 0;
   background: $raised;

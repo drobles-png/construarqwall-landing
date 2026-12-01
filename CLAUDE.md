@@ -4,7 +4,7 @@ Creado desde la plantilla `drobles-png/landings-vsl` con la skill `landings-vsl`
 
 ## Cliente
 - **Construarqwall** (marca visible: The Wall Estudio Arquitectónico, IG @thewall.arquitectura).
-  Habla en el VSL: **Dayanara**, arquitecta. Remodelaciones de casas (áreas sociales, patios,
+  Habla en el VSL: **Andrés**, arquitecto. Remodelaciones de casas (áreas sociales, patios,
   piscinas, cocinas, fachadas) en Samborondón, Ciudad Celeste, Villa Club, La Joya, Villas del Rey,
   Mocolí, Puerto Azul y Vía a la Costa.
 - Ficha en Metrics: activo, servicio completo. **Sin estrategia ni identidad de marca cargadas.**
@@ -28,7 +28,7 @@ preparar la visita (confirmado por David, 18 nov 2026: `menos_15k` no descalific
 ## Diseño
 Estructura corta (4 secciones): hero (titular + portada del video) → banda oscura (el orden:
 diseñamos → presupuestamos → construimos, + obras) → 4 pasos con cajetín de "Cómo empezamos" →
-Dayanara (frase, presentación, zonas, para quién es). Recursos propios: la W de líneas finas del
+Andrés (frase, presentación, zonas, para quién es). Recursos propios: la W de líneas finas del
 logo (logo SVG redibujado, W grande que se dibuja en la banda), arcos del fondo del logo en el hero,
 cajetín de presupuesto. Barlow Condensed + Barlow. Colores del logo: greige `#a69c94`, piedra `#2b2623`.
 
@@ -42,14 +42,14 @@ cajetín de presupuesto. Barlow Condensed + Barlow. Colores del logo: greige `#a
 
 ## Pendientes
 - **Media ID de Wistia** del VSL (`WISTIA_MEDIA_ID` vacío: `/ver-video` sin video).
-- **Foto de Dayanara** (portada del video y sección de presentación). Hoy: render de fachada
+- **Foto de Andrés**: lista (`public/foto-persona.webp`, portada y presentación). Antes: render de fachada
   (`public/portada-fachada.webp`) y de área social (`public/area-social.webp`).
 - Fotos de obras: renders del IG del cliente (`public/obra-*.webp`, 3:2). Originales en
   `~/Downloads/thewall.arquitectura/`.
 - Revisar que los workflows de GHL no tengan la acción "API de conversión de Meta" en registro,
   cualificación o cita (el servidor es `/api/capi` de la landing).
 - Logo en vector/PNG en alta (el SVG actual está redibujado a mano).
-- Apellido de Dayanara y si la marca visible es "The Wall" o "Construarqwall".
+- Apellido de Andrés y si la marca visible es "The Wall" o "Construarqwall".
 - Datos legales: razón social y RUC (`LEGAL`).
 - Estrategia e identidad de marca en Metrics (`ficha_tecnica` vacía).
 
