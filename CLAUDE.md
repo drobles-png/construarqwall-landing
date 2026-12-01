@@ -36,7 +36,7 @@ cajetín de presupuesto. Barlow Condensed + Barlow. Colores del logo: greige `#a
 ## Publicación (18 nov 2026)
 - Producción: **https://construarqwall-lng.vercel.app** · Vercel `bakano-proyects/construarqwall-landing`,
   conectado al repo (cada push a main publica). Env: `META_PIXEL_ID`, `META_CAPI_TOKEN`.
-- Meta en **modo landing** (CAPI desde `/api/capi`). Probado con `TEST98855` y ya quitado.
+- Meta en **modo landing** (CAPI desde `/api/capi`). Dedup verificada con `TEST98855` (18 nov) y `TEST31359` (1 dic), ya quitados. Workflows de GHL sin la acción de Meta (revisado por David, 1 dic).
 - GHL probado de punta a punta (MCP): 1 contacto, notas, tags, FB clid, oportunidad en
   "Agendó llamada" / "No califica". Contactos de prueba borrados.
 - Pruebas: `e2e/agenda.json` (califica) y `e2e/no-califica.json` (zona = otra).
@@ -44,8 +44,6 @@ cajetín de presupuesto. Barlow Condensed + Barlow. Colores del logo: greige `#a
 ## Pendientes
 - Fotos de obras: renders del IG del cliente (`public/obra-*.webp`, 3:2). Originales en
   `~/Downloads/thewall.arquitectura/`.
-- Revisar que los workflows de GHL no tengan la acción "API de conversión de Meta" en registro,
-  cualificación o cita (el servidor es `/api/capi` de la landing).
 - Apellido de Andrés.
 - Datos legales: razón social y RUC (`LEGAL`).
 - Estrategia e identidad de marca en Metrics (`ficha_tecnica` vacía).
