@@ -14,6 +14,7 @@ Agenda (sin pago): `/` → registro → `/ver-video` → cualificación → `/ag
 `CiMZXiIACMrNMkoz1eya`, visita técnica de $30) → `/cita-confirmada`. No califica → `/sin-espacio`.
 
 ## Config usada (`src/config/funnel.ts`)
+- Video: Wistia `75de66mye4` ("01 - VSL- the wall Video", 8:54).
 - Pixel `1817846173673919` · CAPI: token en `.env.local` y en Vercel (`META_CAPI_TOKEN`).
 - Webhooks GHL: contacto `…/6s4CegXvb9aslO5J4JwS`, cualificación `…/jWP7sXeSWQqKNvRW0J72`.
 - `SITE_URL` = `https://construarqwall-lng.vercel.app` · `STORAGE_PREFIX` `cqw` · `FUNNEL_TAG` `funnel-construarqwall`.
