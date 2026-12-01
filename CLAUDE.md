@@ -41,7 +41,7 @@ cajetín de presupuesto. Barlow Condensed + Barlow. Colores del logo: greige `#a
 - Pruebas: `e2e/agenda.json` (califica) y `e2e/no-califica.json` (zona = otra).
 
 ## Pendientes
-- **Media ID de Wistia** del VSL (`WISTIA_MEDIA_ID` vacío: `/ver-video` sin video).
+- Color del reproductor de Wistia (hoy azul por defecto; se cambia en Wistia, no en el repo).
 - **Foto de Andrés**: lista (`public/foto-persona.webp`, portada y presentación). Antes: render de fachada
   (`public/portada-fachada.webp`) y de área social (`public/area-social.webp`).
 - Fotos de obras: renders del IG del cliente (`public/obra-*.webp`, 3:2). Originales en

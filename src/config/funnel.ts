@@ -42,7 +42,7 @@ export const VSL_POSTER_FALLBACK = '/foto-persona.webp' // ej. '/vsl-poster.webp
 export const LOGO_URL = 'https://construarqwall-lng.vercel.app/logo.svg'
 
 // ── Video ─────────────────────────────────────────────────────────────────────
-export const WISTIA_MEDIA_ID = ''
+export const WISTIA_MEDIA_ID = '75de66mye4'
 // Segundos que el CTA de /ver-video queda bloqueado (0 = sin bloqueo). En localhost son 3 s.
 export const CTA_UNLOCK_SECONDS = 120
 
